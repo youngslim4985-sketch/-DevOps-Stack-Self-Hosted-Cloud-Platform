@@ -1,0 +1,5 @@
+{
+  "name": "CloudFactory",
+  "description": "A self-hosted cloud platform for running and scaling applications.",
+  "requestFramePermissions": []
+}
